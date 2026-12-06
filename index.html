@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="RupeeRuble Connect — a concept platform for Indian students in Russia to discover INR/RUB exchange opportunities.">
+<title>RupeeRuble Connect — India × Russia</title>
+<style>
+:root{--ink:#172a27;--muted:#66736f;--green:#164b40;--mint:#e8f3ee;--gold:#e5b75b;--paper:#f7f8f5;--line:#e4e9e5;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#ffffffd9}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.5px}.logo{height:38px;width:38px;border-radius:12px;background:var(--green);color:white;display:grid;place-items:center;font-size:13px;font-weight:800}
+.links{display:flex;gap:27px;color:#52615c;font-size:14px}.navbtn,.primary{background:var(--green);color:white;padding:12px 18px;border-radius:11px;font-weight:700;font-size:14px;border:0;cursor:pointer}
+.hero{padding:76px 0 56px;display:grid;grid-template-columns:1.12fr .88fr;gap:50px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--green);padding:8px 12px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.3px}
+.dot{width:7px;height:7px;background:#3d9b78;border-radius:50%}h1{font-size:clamp(42px,6vw,67px);line-height:1.02;letter-spacing:-3px;margin:22px 0 18px;max-width:650px}
+h1 span{color:var(--green)}.lead{font-size:17px;line-height:1.7;color:var(--muted);max-width:560px}.actions{display:flex;gap:12px;align-items:center;margin-top:27px;flex-wrap:wrap}.secondary{padding:12px 18px;border:1px solid #cfd9d3;border-radius:11px;font-weight:700;font-size:14px;background:white}
+.fine{font-size:11px;color:var(--muted);margin-top:15px;line-height:1.5}
+.visual{background:var(--green);border-radius:26px;padding:27px;color:white;min-height:330px;position:relative;overflow:hidden}
+.visual:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff24;border-radius:50%;right:-80px;top:-80px;box-shadow:0 0 0 35px #ffffff0a,0 0 0 75px #ffffff08}
+.visual-top{display:flex;justify-content:space-between;align-items:center;color:#d4e4dc;font-size:12px}.demo{border:1px solid #ffffff45;padding:6px 9px;border-radius:99px;font-size:10px;letter-spacing:.7px}
+.currency{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:38px;position:relative;z-index:1}.currency-card{background:#ffffff12;border:1px solid #ffffff26;border-radius:17px;padding:19px}.currency-card small{color:#c8d9d2}.currency-card strong{display:block;font-size:31px;margin-top:7px;letter-spacing:-1px}.swap{width:39px;height:39px;background:var(--gold);color:#26352f;border-radius:50%;display:grid;place-items:center;font-size:20px;margin:-19px auto 0;position:relative;z-index:2;border:5px solid var(--green)}
+.visual-foot{margin-top:23px;color:#d5e3dd;font-size:12px;position:relative;z-index:1}
+.section{padding:45px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}h2{font-size:30px;letter-spacing:-1px;margin:0 0 8px}.sub{color:var(--muted);margin:0;font-size:14px;line-height:1.6}
+.notice{background:#fff8e9;border:1px solid #f1dfb8;padding:13px 15px;border-radius:12px;color:#715624;font-size:12px;line-height:1.5;margin:20px 0}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.filters input,.filters select{border:1px solid var(--line);background:white;padding:11px 13px;border-radius:10px;color:var(--ink);font:inherit;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:19px}.cardtop{display:flex;justify-content:space-between;align-items:center}.tag{background:var(--mint);color:var(--green);font-size:10px;font-weight:800;padding:6px 8px;border-radius:99px}.city{font-size:12px;color:var(--muted)}.amount{font-size:27px;font-weight:800;letter-spacing:-1px;margin:19px 0 3px}.direction{font-size:12px;color:var(--muted)}.cardbottom{border-top:1px solid var(--line);margin-top:18px;padding-top:13px;display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:22px}.step{padding:20px;background:white;border:1px solid var(--line);border-radius:16px}.num{height:32px;width:32px;display:grid;place-items:center;background:var(--mint);color:var(--green);font-weight:800;border-radius:10px}.step h3{font-size:16px;margin:15px 0 7px}.step p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
+footer{margin-top:55px;background:#122d27;color:#e8f0ec;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center}.foot small{color:#b7c9c1;line-height:1.6}.hidden{display:none!important}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:48px;gap:28px}.cards{grid-template-columns:1fr 1fr}.links{display:none}.steps{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:520px){.wrap{padding:0 17px}h1{letter-spacing:-2px}.cards{grid-template-columns:1fr}.visual{min-height:300px;padding:21px}.currency-card strong{font-size:26px}.foot{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<nav><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%">
+<a class="brand" href="#"><span class="logo">RR</span><span>RupeeRuble <span style="color:#43816d">Connect</span></span></a>
+<div class="links"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#safety">Safety</a></div>
+<a class="navbtn" href="#explore">Explore demo</a></div></nav>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow"><span class="dot"></span> MADE FOR INDIA–RUSSIA STUDENT LIFE</div>
+<h1>India and Russia,<br><span>closer together.</span></h1>
+<p class="lead">A simple place for Indian students in Russia to discover people looking for INR and RUB exchange opportunities.</p>
+<div class="actions"><a class="primary" href="#explore">Explore exchange board ↗</a><a class="secondary" href="#how">See how it works</a></div>
+<p class="fine">Concept preview only · No live rates, payments, money transfers or verified users.</p></div>
+<div class="visual"><div class="visual-top"><strong>INDIA <span style="color:var(--gold)">×</span> RUSSIA</strong><span class="demo">DEMO PREVIEW</span></div>
+<div class="currency"><div class="currency-card"><small>Indian Rupee</small><strong>₹ INR</strong></div><div class="currency-card"><small>Russian Ruble</small><strong>₽ RUB</strong></div></div><div class="swap">⇄</div>
+<div class="visual-foot">A community concept to help people discover compatible exchange needs.</div></div>
+</section>
+<section class="section" id="explore">
+<div class="section-head"><div><h2>Explore the exchange board</h2><p class="sub">Example listings to demonstrate how the marketplace could look.</p></div><span class="tag">SAMPLE DATA</span></div>
+<div class="notice"><strong>Demo only:</strong> These listings and amounts are fictional examples, not real offers or current exchange rates. Do not send money or personal banking details to anyone based on this prototype.</div>
+<div class="filters"><input id="search" type="search" placeholder="Search city (e.g. Kazan)" aria-label="Search city"><select id="direction" aria-label="Filter direction"><option value="all">All directions</option><option value="inr-rub">INR → RUB needed</option><option value="rub-inr">RUB → INR needed</option></select></div>
+<div class="cards" id="cards">
+<article class="card" data-city="moscow" data-dir="inr-rub"><div class="cardtop"><span class="tag">INR → RUB</span><span class="city">Moscow</span></div><div class="amount">₹ 25,000</div><div class="direction">Sample: looking for RUB</div><div class="cardbottom"><span>Student community</span><span>Demo listing</span></div></article>
+<article class="card" data-city="kazan" data-dir="rub-inr"><div class="cardtop"><span class="tag">RUB → INR</span><span class="city">Kazan</span></div><div class="amount">₽ 30,000</div><div class="direction">Sample: looking for INR</div><div class="cardbottom"><span>Student community</span><span>Demo listing</span></div></article>
+<article class="card" data-city="yekaterinburg" data-dir="inr-rub"><div class="cardtop"><span class="tag">INR → RUB</span><span class="city">Yekaterinburg</span></div><div class="amount">₹ 15,000</div><div class="direction">Sample: looking for RUB</div><div class="cardbottom"><span>Student community</span><span>Demo listing</span></div></article>
+</div><p id="empty" class="sub hidden" style="padding:20px 0">No sample listings match that search.</p>
+</section>
+<section class="section" id="how"><h2>How the concept works</h2><p class="sub">A straightforward discovery experience, designed around student needs.</p>
+<div class="steps"><div class="step"><div class="num">01</div><h3>Share an exchange need</h3><p>A future verified member could state the currency direction, amount range and city — without exposing bank details publicly.</p></div>
+<div class="step"><div class="num">02</div><h3>Discover a possible match</h3><p>Browse compatible requests and review clear terms, identity checks and platform safety information.</p></div>
+<div class="step"><div class="num">03</div><h3>Use approved channels</h3><p>Any real exchange would need to happen only through legally permitted, appropriately regulated providers.</p></div></div></section>
+<section class="section" id="safety"><h2>Trust comes first.</h2><p class="sub">Before any real-world launch, the platform needs a legal and safety foundation.</p>
+<div class="notice" style="background:#edf4f0;border-color:#d6e5dc;color:#31594d"><strong>Launch requirement:</strong> Obtain qualified legal advice on Indian and Russian currency-control, payment, anti-money-laundering, identity-verification, data-protection and licensing rules. A platform fee or matching service may itself trigger regulatory obligations. Do not launch live transactions until these are resolved with qualified adults and regulated partners.</div>
+</section>
+</main>
+<footer><div class="wrap foot"><div class="brand"><span class="logo" style="background:#e5b75b;color:#183b32">RR</span><span>RupeeRuble Connect</span></div><small>India × Russia student community concept<br>© 2026 RupeeRuble Connect · Prototype, not a financial service</small></div></footer>
+<script>
+const search=document.getElementById('search'),direction=document.getElementById('direction'),cards=[...document.querySelectorAll('.card')],empty=document.getElementById('empty');
+function filter(){let q=search.value.trim().toLowerCase(),d=direction.value,shown=0;cards.forEach(c=>{let ok=c.dataset.city.includes(q)&&(d==='all'||c.dataset.dir===d);c.classList.toggle('hidden',!ok);if(ok)shown++});empty.classList.toggle('hidden',shown!==0)}
+search.addEventListener('input',filter);direction.addEventListener('change',filter);
+</script>
+</body></html>
